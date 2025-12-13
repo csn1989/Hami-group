@@ -69,8 +69,9 @@ npm install
 **الحل:** سيقترح Vite منفذ آخر تلقائياً (مثل 3001)
 
 ## 📞 الدعم
-
-للمزيد من المساعدة، راجع التوثيق الكامل في `/guidelines/Guidelines.md`
-
+فريق حامي 
+نعمه الصيعري nimaalsaiary@gmail.com (+966 55 179 3688) 
+- عزيزة الصيعري azizahalsaiary@gmail.com (+966 50 245 3216)
+ - سارة الصيعري saraalsara2030@gmail.com (+966 55 620 3768) 
 ---
 
